@@ -1,9 +1,10 @@
+import { employeeIdSearch, searchBtn } from '../pageObjects/EmployeeListPageObject';
 class EmployeeListPage {
   constructor(page) {
     this.page = page;
 
-    this.employeeIdSearch = page.getByRole('textbox').nth(2);
-    this.searchBtn = page.getByRole('button', { name: 'Search' });
+    this.employeeIdSearch = page.getByRole(employeeIdSearch.role).nth(employeeIdSearch.index);
+    this.searchBtn = page.getByRole(searchBtn.role, { name: searchBtn.name });
   }
 
   async searchByEmployeeId(empId) {

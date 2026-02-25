@@ -1,7 +1,8 @@
+import { pimSearch } from "../pageObjects/DashboardPageObject"; 
 class DashboardPage {
   constructor(page) {
     this.page = page;
-    this.pimMenu = page.getByRole('link', { name: 'PIM' });
+    this.pimMenu = page.getByRole(pimSearch.role, { name: pimSearch.name });
   }
 
   async clickPIM() {

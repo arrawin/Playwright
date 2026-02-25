@@ -1,10 +1,12 @@
+import { addEmployeeMenu, employeeListMenu } from '../pageObjects/PIMPageObject';
 class PIMPage {
   constructor(page) {
     this.page = page;
-    this.addEmployeeMenu = page.getByRole('link', { name: 'Add Employee' });
-    this.employeeListMenu = page.getByRole('link', { name: 'Employee List' });
+    this.addEmployeeMenu = page.getByRole(addEmployeeMenu.role, { name: addEmployeeMenu.name });
+    this.employeeListMenu = page.getByRole(employeeListMenu.role, { name: employeeListMenu.name });
   }
 
+  
   async goToAddEmployee() {
     await this.addEmployeeMenu.click();
   }
