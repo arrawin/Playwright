@@ -5,12 +5,6 @@ node_modules/
 playwright-report/
 blob-report/
 
-# Videos
-*.webm
-
-# Traces
-*.zip
-
 # Logs
 *.log
 
