@@ -2,12 +2,8 @@
 node_modules/
 
 # Playwright test results
-test-results/
 playwright-report/
 blob-report/
-
-# Screenshots
-screenshots/
 
 # Videos
 *.webm
